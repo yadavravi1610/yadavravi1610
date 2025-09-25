@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Ravinder</h1>
 <h3 align="center">Making the Web Beautiful & Functional</h3>
 
-- 🌱 I’m currently learning **NextJs**
+- 🌱 I’m currently learning **Python**
 
 - 👨‍💻 All of my projects are available at [https://portfolio-website-theta-liart.vercel.app](https://portfolio-website-theta-liart.vercel.app)
 
